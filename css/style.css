@@ -1,0 +1,141 @@
+
+body {
+    margin: 0;
+    padding: 0;
+   
+    background-size: cover;
+    
+ 
+}
+
+.titulo, p{
+    color: #fff;
+    flex-direction: column;
+    margin-right: 100px;
+}
+
+
+.campo-preenchido{
+    border: 1px solid #1cc13d
+}
+
+
+.container {
+    min-height: 100vh; 
+    width: 100%;
+    padding: 40px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background: linear-gradient(90deg, #48a6b5, #9c27b0);
+  
+}
+
+
+
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+
+
+.obrigatorio{
+    font-size: 12px;
+    color: red;
+    display: block;
+   
+
+}
+
+.titulo {
+    height: 900;
+    font-size: 35px;
+    height: 400;
+   margin-left: 50px;
+}
+
+
+
+input:focus{
+    outline: none;
+}
+
+
+.campo-ok{
+    border-color: #1cc13d;
+}
+
+
+.formulario {
+    background: white;
+    padding: 78px;
+    margin-right: 50px;
+    
+    width: 550px;
+}
+
+
+.texto{
+    font-size: 15px;
+    line-height: 1.8;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    text-align: center;
+    font-family: 'Roboto',sans-serif;
+    margin-left: 40px;
+}
+
+
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    
+    border-radius: 5px;   
+}
+
+
+
+.formulario .mensagem{
+    height: 100px;
+}
+
+
+
+
+
+
+.paragrafo {
+    font-size: 20px;
+   margin-bottom: 15px;
+   color: black;
+}
+
+
+.botao {
+    width: 100%;
+    padding: 12px;
+    background: #32d07b;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+}
